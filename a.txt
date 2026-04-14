@@ -1,0 +1,1 @@
+apple, pear, banana, orange, cat, dog, sun, moon, book, table, window
